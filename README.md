@@ -8,7 +8,7 @@ UNICON 2025 출품 (2025.11)
 BetterGround University 최종 성과 공유회 올해의 게임상 (2025.11)
 Nexon Dream Members 2026 출품 (2026.02)
 49DAYS 텀블벅 펀딩 300% 달성 (2026.05 ~ 2026.07)
-49days Steam 출시 (2026.09)
+49DAYS Steam 출시 (2026.09)
 ```
 
 **TEAM OFFBEAT - Rhythm Orbit (or Bit!)** <a href="https://github.com/TEAM-OFFBEAT"><img src="https://github.com/TEAM-OFFBEAT.png" width="20" align="absmiddle"/></a> <a href="https://betterground-platform.vercel.app/"><img src="https://img.shields.io/badge/BetterGround-4B5563?style=flat-square" align="absmiddle"/></a>
