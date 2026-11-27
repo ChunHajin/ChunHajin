@@ -38,7 +38,7 @@ KING 테크 리드 (2026.02 ~ 2027.01)
 
 ```
 Euron 10기 ML 세션 수료 (2026.03 ~ 2026.08)
-《파이썬 머신러닝 완벽 가이드》 필사 및 실습 (2026.03 ~ 2026.06)
+『파이썬 머신러닝 완벽 가이드』 필사 및 실습 (2026.03 ~ 2026.06)
 ```
 
 **ML 프로젝트** <a href="https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction/data"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" align="absmiddle"/></a>
