@@ -45,7 +45,7 @@ Euron 10기 ML 세션 수료 (2026.03 ~ 2026.08)
 
 ```
 Kaggle 대회 ROGII - Wellbore Geology Prediction 참가 (2026.06 ~ 2026.08)
-2026-2 기계학습 프로젝트 Tor Website Fingerprinting 모델팀 팀장 (2026.10 ~ 2026.12)
+2026-2 기계학습 Tor Website Fingerprinting 프로젝트 모델팀 팀장 (2026.10 ~ 2026.12)
 ```
 
 ---
